@@ -1,0 +1,44 @@
+# ---------- Quartus generated ----------
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/
+quartus/simulation/
+quartus/greybox_tmp/
+quartus/*.qws
+quartus/*.qdf
+quartus/*.bak
+*.qarlog
+*.done
+*.smsg
+*.jdi
+*.sld
+*.chg
+
+# ---------- ModelSim / Questa ----------
+rtl_work/
+work/
+transcript
+vsim.wlf
+*.wlf
+modelsim.ini
+*.vstf
+*.do.bak
+
+# ---------- Icarus / build ----------
+build/
+*.vvp
+waveform.vcd
+
+# ---------- Python ----------
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---------- OS / editors ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
