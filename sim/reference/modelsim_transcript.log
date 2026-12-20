@@ -1,0 +1,176 @@
+# Reading pref.tcl
+# ERROR: No extended dataflow license exists
+# do transportsafety_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/20.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/VANSH/Project/TransportSafety/quartus_project {C:/Users/VANSH/Project/TransportSafety/quartus_project/safetymonitor.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 20:35:27 on Dec 04,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/VANSH/Project/TransportSafety/quartus_project" C:/Users/VANSH/Project/TransportSafety/quartus_project/safetymonitor.v 
+# -- Compiling module safetymonitor
+# 
+# Top level modules:
+# 	safetymonitor
+# End time: 20:35:27 on Dec 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/VANSH/Project/TransportSafety/quartus_project {C:/Users/VANSH/Project/TransportSafety/quartus_project/tb_safetymonitor.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 20:35:27 on Dec 04,2025
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/VANSH/Project/TransportSafety/quartus_project" C:/Users/VANSH/Project/TransportSafety/quartus_project/tb_safetymonitor.v 
+# -- Compiling module tb_safetymonitor
+# 
+# Top level modules:
+# 	tb_safetymonitor
+# End time: 20:35:27 on Dec 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L fiftyfivenm_ver -L rtl_work -L work -voptargs="+acc"  tb_safetymonitor
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L fiftyfivenm_ver -L rtl_work -L work -voptargs=""+acc"" tb_safetymonitor 
+# Start time: 20:35:27 on Dec 04,2025
+# Loading work.tb_safetymonitor
+# Loading work.safetymonitor
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# 0 | Accel:  0 | Steer: 50 | Brake:0 | Danger:x | Emergency:x
+# 5000 | Accel:  0 | Steer: 50 | Brake:0 | Danger:0 | Emergency:0
+# 
+# 
+# ╔════════════════════════════════════════════════════════════╗
+# ║ SCENARIO 1: SAFE DRIVING                                  ║
+# ║ Characteristics:                                           ║
+# ║   - Acceleration: 100-120 (moderate)                      ║
+# ║   - Steering: 45-55 (small changes, < 5 units)            ║
+# ║   - Brake: Always engaged (1)                             ║
+# ║ Expected Result: Both flags remain LOW                    ║
+# ╚════════════════════════════════════════════════════════════╝
+# 
+# 
+# 15000 | Accel:  0 | Steer: 50 | Brake:0 | Danger:1 | Emergency:0
+# 25000 | Accel:114 | Steer: 53 | Brake:1 | Danger:0 | Emergency:0
+# 35000 | Accel:101 | Steer: 48 | Brake:1 | Danger:0 | Emergency:0
+# 45000 | Accel:106 | Steer: 54 | Brake:1 | Danger:0 | Emergency:0
+# 55000 | Accel:105 | Steer: 48 | Brake:1 | Danger:0 | Emergency:0
+# 65000 | Accel:109 | Steer: 53 | Brake:1 | Danger:0 | Emergency:0
+# 75000 | Accel:100 | Steer: 50 | Brake:1 | Danger:0 | Emergency:0
+# 85000 | Accel:100 | Steer: 53 | Brake:1 | Danger:0 | Emergency:0
+# 95000 | Accel:119 | Steer: 45 | Brake:1 | Danger:0 | Emergency:0
+# 105000 | Accel:110 | Steer: 46 | Brake:1 | Danger:0 | Emergency:0
+# 115000 | Accel:115 | Steer: 53 | Brake:1 | Danger:0 | Emergency:0
+# 125000 | Accel:105 | Steer: 46 | Brake:1 | Danger:0 | Emergency:0
+# 135000 | Accel:118 | Steer: 47 | Brake:1 | Danger:0 | Emergency:0
+# 145000 | Accel:119 | Steer: 47 | Brake:1 | Danger:0 | Emergency:0
+# 155000 | Accel:111 | Steer: 47 | Brake:1 | Danger:0 | Emergency:0
+# 165000 | Accel:107 | Steer: 46 | Brake:1 | Danger:0 | Emergency:0
+# 175000 | Accel:119 | Steer: 46 | Brake:1 | Danger:0 | Emergency:0
+# 185000 | Accel:114 | Steer: 45 | Brake:1 | Danger:0 | Emergency:0
+# 195000 | Accel:115 | Steer: 50 | Brake:1 | Danger:0 | Emergency:0
+# 205000 | Accel:100 | Steer: 49 | Brake:1 | Danger:0 | Emergency:0
+# ✓ Scenario 1 Complete - Expected: danger_flag=0, emergency_flag=0
+#   Actual: danger_flag=0, emergency_flag=0
+# 
+# 215000 | Accel:119 | Steer: 49 | Brake:1 | Danger:0 | Emergency:0
+# 
+# 
+# ╔════════════════════════════════════════════════════════════╗
+# ║ SCENARIO 2: UNSAFE ACCELERATION                          ║
+# ║ Characteristics:                                           ║
+# ║   - Acceleration: 210-230 (VERY HIGH)                    ║
+# ║   - Steering: 50 (steady)                                 ║
+# ║   - Brake: Disengaged (0) - NO BRAKING!                  ║
+# ║ Expected Result: danger_flag pulses, emergency after 5 cy ║
+# ╚════════════════════════════════════════════════════════════╝
+# 
+# 
+# 245000 | Accel:228 | Steer: 50 | Brake:0 | Danger:0 | Emergency:0
+# 255000 | Accel:226 | Steer: 50 | Brake:0 | Danger:1 | Emergency:0
+#   [Cycle 23] DANGER DETECTED! danger_flag=1, emergency_flag=0
+# 265000 | Accel:228 | Steer: 50 | Brake:0 | Danger:1 | Emergency:0
+#   [Cycle 24] DANGER DETECTED! danger_flag=1, emergency_flag=0
+#   [Cycle 25] DANGER DETECTED! danger_flag=1, emergency_flag=0
+# 285000 | Accel:225 | Steer: 50 | Brake:0 | Danger:1 | Emergency:0
+#   [Cycle 26] DANGER DETECTED! danger_flag=1, emergency_flag=0
+# 295000 | Accel:224 | Steer: 50 | Brake:0 | Danger:1 | Emergency:0
+#   [Cycle 27] DANGER DETECTED! danger_flag=1, emergency_flag=0
+# 305000 | Accel:230 | Steer: 50 | Brake:0 | Danger:1 | Emergency:1
+#   [Cycle 28] DANGER DETECTED! danger_flag=1, emergency_flag=1
+# 315000 | Accel:227 | Steer: 50 | Brake:0 | Danger:1 | Emergency:1
+#   [Cycle 29] DANGER DETECTED! danger_flag=1, emergency_flag=1
+# 325000 | Accel:211 | Steer: 50 | Brake:0 | Danger:1 | Emergency:1
+#   [Cycle 30] DANGER DETECTED! danger_flag=1, emergency_flag=1
+# 335000 | Accel:214 | Steer: 50 | Brake:0 | Danger:1 | Emergency:1
+#   [Cycle 31] DANGER DETECTED! danger_flag=1, emergency_flag=1
+# 345000 | Accel:221 | Steer: 50 | Brake:0 | Danger:1 | Emergency:1
+#   [Cycle 32] DANGER DETECTED! danger_flag=1, emergency_flag=1
+# 355000 | Accel:218 | Steer: 50 | Brake:0 | Danger:1 | Emergency:1
+#   [Cycle 33] DANGER DETECTED! danger_flag=1, emergency_flag=1
+# 365000 | Accel:211 | Steer: 50 | Brake:0 | Danger:1 | Emergency:1
+#   [Cycle 34] DANGER DETECTED! danger_flag=1, emergency_flag=1
+# 375000 | Accel:222 | Steer: 50 | Brake:0 | Danger:1 | Emergency:1
+#   [Cycle 35] DANGER DETECTED! danger_flag=1, emergency_flag=1
+# ✓ Scenario 2 Complete
+#   Final State: danger_flag=1, emergency_flag=1
+# 
+# 385000 | Accel:215 | Steer: 50 | Brake:0 | Danger:1 | Emergency:1
+# 
+# 
+# ╔════════════════════════════════════════════════════════════╗
+# ║ SCENARIO 3: UNSAFE STEERING (Sharp Turn)                  ║
+# ║ Characteristics:                                           ║
+# ║   - Acceleration: 100 (moderate)                          ║
+# ║   - Steering: 20 → 80 (60 unit change, EXCEEDS 30!)      ║
+# ║   - Brake: Engaged (1)                                    ║
+# ║ Expected Result: danger_flag pulses when steering changes ║
+# ╚════════════════════════════════════════════════════════════╝
+# 
+# 
+#   [Cycle 36] STEERING DANGER! steer=40, danger_flag=1
+# 415000 | Accel:100 | Steer: 40 | Brake:1 | Danger:1 | Emergency:1
+#   [Cycle 37] STEERING DANGER! steer=44, danger_flag=1
+# 425000 | Accel:100 | Steer: 44 | Brake:1 | Danger:0 | Emergency:0
+# 435000 | Accel:100 | Steer: 48 | Brake:1 | Danger:0 | Emergency:0
+# 445000 | Accel:100 | Steer: 52 | Brake:1 | Danger:0 | Emergency:0
+# 455000 | Accel:100 | Steer: 56 | Brake:1 | Danger:0 | Emergency:0
+# 465000 | Accel:100 | Steer: 60 | Brake:1 | Danger:0 | Emergency:0
+# 475000 | Accel:100 | Steer: 64 | Brake:1 | Danger:0 | Emergency:0
+# 485000 | Accel:100 | Steer: 68 | Brake:1 | Danger:0 | Emergency:0
+# 495000 | Accel:100 | Steer: 72 | Brake:1 | Danger:0 | Emergency:0
+# 505000 | Accel:100 | Steer: 76 | Brake:1 | Danger:0 | Emergency:0
+# 515000 | Accel:100 | Steer: 20 | Brake:1 | Danger:0 | Emergency:0
+# 525000 | Accel:100 | Steer: 24 | Brake:1 | Danger:1 | Emergency:0
+#   [Cycle 48] STEERING DANGER! steer=28, danger_flag=1
+# 535000 | Accel:100 | Steer: 28 | Brake:1 | Danger:0 | Emergency:0
+# 545000 | Accel:100 | Steer: 32 | Brake:1 | Danger:0 | Emergency:0
+# ✓ Scenario 3 Complete
+#   Final State: danger_flag=0, emergency_flag=0
+# 
+# 555000 | Accel:100 | Steer: 36 | Brake:1 | Danger:0 | Emergency:0
+# 
+# 
+# ╔════════════════════════════════════════════════════════════╗
+# ║ ✓ SIMULATION COMPLETE                                     ║
+# ║ All scenarios executed successfully                       ║
+# ║ Total simulation cycles: 50                              ║
+# ║ Next: Analyze waveforms in ModelSim viewer                ║
+# ╚════════════════════════════════════════════════════════════╝
+# 
+# ** Note: $finish    : C:/Users/VANSH/Project/TransportSafety/quartus_project/tb_safetymonitor.v(209)
+#    Time: 655 ns  Iteration: 1  Instance: /tb_safetymonitor
+# Break key hit
+# Break key hit
+# Break key hit
+# Break key hit
+# Break key hit

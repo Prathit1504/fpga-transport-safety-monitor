@@ -1,0 +1,28 @@
+======================================================================
+ML ANALYSIS FOR FPGA TRANSPORT SAFETY MONITORING
+======================================================================
+
+DATASET SUMMARY
+----------------------------------------------------------------------
+Total Samples: 30
+Features: acceleration, steering_angle, brake_status, steer_diff (UA), danger_duration (DD), accel_ema (EMA)
+Safe Samples: 22
+Unsafe Samples: 8
+
+DECISION TREE PERFORMANCE
+----------------------------------------------------------------------
+Accuracy: 100.00%
+Max Depth: 3
+
+EXTRACTED SAFETY RULES
+----------------------------------------------------------------------
+Rule 1: acceleration >= 200 AND brake_status == 0 -> UNSAFE
+Rule 2: steer_diff (UA) >= 30 -> UNSAFE
+Rule 3: danger_duration (DD) >= 5 cycles -> EMERGENCY
+
+HARDWARE PARAMETERS
+----------------------------------------------------------------------
+ACCEL_HIGH         = 8'd200      (Acceleration threshold)
+STEER_DIFF_HIGH    = 8'd30       (Steering change threshold)
+DANGER_THRESHOLD   = 4'd5        (Cycles to emergency)
+Clock Frequency    = 100 MHz     (10 ns period)

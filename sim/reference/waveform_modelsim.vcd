@@ -1,0 +1,557 @@
+$date
+	Thu Dec 04 20:35:36 2025
+$end
+$version
+	ModelSim Version 2020.1
+$end
+$timescale
+	1ps
+$end
+
+$scope module tb_safetymonitor $end
+$var reg 1 ! clk $end
+$var reg 1 " reset $end
+$var reg 8 # accel [7:0] $end
+$var reg 8 $ steer [7:0] $end
+$var reg 1 % brake $end
+$var wire 1 & danger_flag $end
+$var wire 1 ' emergency_flag $end
+$var integer 32 ( scenario $end
+$var integer 32 ) cycle_count $end
+
+$scope module uut $end
+$var parameter 8 * ACCEL_HIGH $end
+$var parameter 8 + STEER_DIFF_HIGH $end
+$var parameter 4 , DANGER_THRESHOLD $end
+$var parameter 2 - SAFE_STATE $end
+$var parameter 2 . DANGER_STATE $end
+$var parameter 2 / EMERGENCY_STATE $end
+$var wire 1 0 clk $end
+$var wire 1 1 reset $end
+$var wire 1 2 accel [7] $end
+$var wire 1 3 accel [6] $end
+$var wire 1 4 accel [5] $end
+$var wire 1 5 accel [4] $end
+$var wire 1 6 accel [3] $end
+$var wire 1 7 accel [2] $end
+$var wire 1 8 accel [1] $end
+$var wire 1 9 accel [0] $end
+$var wire 1 : steer [7] $end
+$var wire 1 ; steer [6] $end
+$var wire 1 < steer [5] $end
+$var wire 1 = steer [4] $end
+$var wire 1 > steer [3] $end
+$var wire 1 ? steer [2] $end
+$var wire 1 @ steer [1] $end
+$var wire 1 A steer [0] $end
+$var wire 1 B brake $end
+$var reg 1 C danger_flag $end
+$var reg 1 D emergency_flag $end
+$var reg 8 E steer_prev [7:0] $end
+$var reg 8 F steer_diff [7:0] $end
+$var reg 4 G danger_count [3:0] $end
+$var reg 2 H state [1:0] $end
+$var reg 2 I next_state [1:0] $end
+$var wire 1 J danger_condition $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+1"
+b0 #
+b110010 $
+0%
+xC
+xD
+bx E
+bx F
+bx G
+bx H
+bx I
+b11001000 *
+b11110 +
+b101 ,
+b0 -
+b1 .
+b10 /
+b0 (
+b0 )
+x&
+x'
+xJ
+0B
+0A
+1@
+0?
+0>
+1=
+1<
+0;
+0:
+09
+08
+07
+06
+05
+04
+03
+02
+11
+00
+$end
+#5000
+1!
+10
+0"
+01
+b0 E
+b0 G
+0C
+0D
+b0 H
+0&
+0'
+b110010 F
+1J
+#10000
+0!
+00
+#15000
+1!
+10
+b1 (
+b110010 E
+1C
+b1 G
+1&
+b0 F
+0J
+#20000
+0!
+00
+#25000
+1!
+10
+b1110010 #
+b110101 $
+1%
+b1 )
+18
+15
+14
+13
+1B
+1A
+0@
+1?
+b11 F
+0C
+b0 G
+0&
+#30000
+0!
+00
+#35000
+1!
+10
+b1100101 #
+b110000 $
+b10 )
+19
+08
+17
+05
+0A
+0?
+b10 F
+b110101 E
+b101 F
+#40000
+0!
+00
+#45000
+1!
+10
+b1101010 #
+b110110 $
+b11 )
+09
+18
+07
+16
+1@
+1?
+b1 F
+b110000 E
+b110 F
+#50000
+0!
+00
+#55000
+1!
+10
+b1101001 #
+b110000 $
+b100 )
+19
+08
+0@
+0?
+b0 F
+b110110 E
+b110 F
+#60000
+0!
+00
+#65000
+1!
+10
+b1101101 #
+b110101 $
+b101 )
+17
+1A
+1?
+b1 F
+b110000 E
+b101 F
+#70000
+0!
+00
+#75000
+1!
+10
+b1100100 #
+b110010 $
+b110 )
+09
+06
+0A
+1@
+0?
+b10 F
+b110101 E
+b11 F
+#80000
+0!
+00
+#85000
+1!
+10
+b110101 $
+b111 )
+1A
+0@
+1?
+b0 F
+b110010 E
+b11 F
+#90000
+0!
+00
+#95000
+1!
+10
+b1110111 #
+b101101 $
+b1000 )
+19
+18
+15
+1>
+0=
+b101 F
+b110101 E
+b1000 F
+#100000
+0!
+00
+#105000
+1!
+10
+b1101110 #
+b101110 $
+b1001 )
+09
+16
+05
+0A
+1@
+b111 F
+b101101 E
+b1 F
+#110000
+0!
+00
+#115000
+1!
+10
+b1110011 #
+b110101 $
+b1010 )
+19
+07
+06
+15
+1A
+0@
+0>
+1=
+b1000 F
+b101110 E
+b111 F
+#120000
+0!
+00
+#125000
+1!
+10
+b1101001 #
+b101110 $
+b1011 )
+08
+16
+05
+0A
+1@
+1>
+0=
+b0 F
+b110101 E
+b111 F
+#130000
+0!
+00
+#135000
+1!
+10
+b1110110 #
+b101111 $
+b1100 )
+09
+18
+17
+06
+15
+1A
+b110 F
+b101110 E
+b1 F
+#140000
+0!
+00
+#145000
+1!
+10
+b1110111 #
+b1101 )
+19
+b101111 E
+b0 F
+#150000
+0!
+00
+#155000
+1!
+10
+b1101111 #
+b1110 )
+16
+05
+#160000
+0!
+00
+#165000
+1!
+10
+b1101011 #
+b101110 $
+b1111 )
+07
+0A
+b1 F
+#170000
+0!
+00
+#175000
+1!
+10
+b1110111 #
+b10000 )
+17
+06
+15
+b101110 E
+b0 F
+#180000
+0!
+00
+#185000
+1!
+10
+b1110010 #
+b101101 $
+b10001 )
+09
+07
+1A
+0@
+b1 F
+#190000
+0!
+00
+#195000
+1!
+10
+b1110011 #
+b110010 $
+b10010 )
+19
+0A
+1@
+0?
+0>
+1=
+b100 F
+b101101 E
+b101 F
+#200000
+0!
+00
+#205000
+1!
+10
+b1100100 #
+b110001 $
+b10011 )
+09
+08
+17
+05
+1A
+0@
+b100 F
+b110010 E
+b1 F
+#210000
+0!
+00
+#215000
+1!
+10
+b1110111 #
+b10100 )
+19
+18
+15
+b110001 E
+b0 F
+#220000
+0!
+00
+#225000
+1!
+10
+#230000
+0!
+00
+#235000
+1!
+10
+b10 (
+#240000
+0!
+00
+#245000
+1!
+10
+b11100100 #
+b110010 $
+0%
+b10101 )
+09
+08
+05
+12
+0B
+1J
+0A
+1@
+b1 F
+#250000
+0!
+00
+#255000
+1!
+10
+b11100010 #
+b10110 )
+18
+07
+b110010 E
+1C
+b1 G
+1&
+b0 F
+#260000
+0!
+00
+#265000
+1!
+10
+b11100100 #
+b10111 )
+08
+17
+b10 G
+#270000
+0!
+00
+#275000
+1!
+10
+b11000 )
+b11 G
+#280000
+0!
+00
+#285000
+1!
+10
+b11100001 #
+b11001 )
+19
+07
+b100 G
+#290000
+0!
+00
+#295000
+1!
+10
+b11100000 #
+b11010 )
+09
+b101 G
+#300000
+0!
+00
+#305000
+1!
+10
+b11100110 #
+b11011 )
+18
+17
+1D
+1'
+#310000
+0!
+00
+#315000
+1!
+10
+b11100011 #
+b1110

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+*.png binary
+*.sof binary
+*.pof binary
+
+# Let GitHub count the HDL, not the reports
+quartus/reports/** linguist-generated
+sim/reference/** linguist-generated
+*.v linguist-language=Verilog
