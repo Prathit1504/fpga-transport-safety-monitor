@@ -220,11 +220,9 @@ More in [`docs/screenshots/`](docs/screenshots).
 
 ---
 
-## Team
+# Author
 
-- Prathit Patel
-- Vansh Vaghela
-- Krish Bhavsar
+**Prathit Patel**
 
 Government Engineering College, Gandhinagar (Gujarat Technological University)
 
